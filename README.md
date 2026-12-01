@@ -304,3 +304,12 @@ The use of peak caller depends on the type of CLIP data and whether you have rep
 
 - Caution: CLIP bam file HAS TO have reads mapping to EVERY chromosome of the reference genome. If the data is very sparse and there is a chromosome with no reads mapping to it, the pipeline will fail. This is one of the reasons we do not currently use scaffolds but only main chromosomes.
 
+# de.NBI Service
+
+<img src="img/denbi-logo-color.svg" alt="de.NBI logo" width="300">
+
+This is an approved de.NBI service.
+
+### License
+Licensed under the [MIT License](LICENSE).
+
